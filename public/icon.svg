@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#35082e"/>
+      <stop offset="60%" stop-color="#14041f"/>
+      <stop offset="100%" stop-color="#07020c"/>
+    </radialGradient>
+    <linearGradient id="heart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d8d"/>
+      <stop offset="50%" stop-color="#ff1e42"/>
+      <stop offset="100%" stop-color="#9d4edd"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <path d="M128 208s-70-44-70-96c0-25 19-44 43-44 15 0 27 8 27 18 0-10 12-18 27-18 24 0 43 19 43 44 0 52-70 96-70 96z" fill="url(#heart)"/>
+  <text x="128" y="232" text-anchor="middle" fill="#ffd6e8" font-family="sans-serif" font-weight="bold" font-size="22" letter-spacing="2">SHADIA</text>
+</svg>

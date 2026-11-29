@@ -1,0 +1,16 @@
+{
+  "name": "shadia-the-love-drive",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SHADIA – THE LOVE DRIVE ❤️ | 2D Romantic Mobile Driving Game from QAES to SHADIA",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

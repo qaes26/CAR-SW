@@ -1,0 +1,17 @@
+{
+  "name": "SHADIA – THE LOVE DRIVE ❤️",
+  "short_name": "SHADIA ❤️",
+  "description": "A romantic 3D cinematic mobile driving experience from QAES to SHADIA — 25/7/2026 💍",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#07030f",
+  "theme_color": "#ff2e88",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
